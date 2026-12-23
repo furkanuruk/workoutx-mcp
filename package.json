@@ -1,7 +1,7 @@
 {
   "name": "workoutx-mcp",
-  "version": "2.1.0",
-  "description": "Exercise & fitness MCP server for Claude, Cursor, ChatGPT and Grok: 1,900+ exercises with video, workout and program generator, supplements, plus developer tools (typed models, code examples, request debugging, usage stats). Bridges stdio clients to https://api.workoutxapp.com/mcp.",
+  "version": "2.1.1",
+  "description": "Exercise & fitness MCP server for Claude, Cursor, ChatGPT and Grok: 1,900+ exercises with video, workout and program generator, supplements, Calorie API, plus developer tools (typed models, code examples, request debugging, usage stats). Bridges stdio clients to https://api.workoutxapp.com/mcp.",
   "type": "module",
   "bin": {
     "workoutx-mcp": "dist/index.js"

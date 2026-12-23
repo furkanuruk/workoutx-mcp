@@ -4,7 +4,7 @@
   "title": "WorkoutX Exercise API",
   "description": "Exercise API MCP: 1,900+ exercises with video, workout generator, supplements, dev tools.",
   "websiteUrl": "https://workoutxapp.com/mcp.html",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -23,7 +23,7 @@
     {
       "registryType": "npm",
       "identifier": "workoutx-mcp",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "transport": {
         "type": "stdio"
       },

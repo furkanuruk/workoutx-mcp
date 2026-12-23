@@ -14,7 +14,7 @@ import { Server } from "@modelcontextprotocol/sdk/server/index.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { CallToolRequestSchema, ListToolsRequestSchema } from "@modelcontextprotocol/sdk/types.js";
 
-const VERSION = "2.1.0";
+const VERSION = "2.1.1";
 const ENDPOINT = (process.env.WORKOUTX_MCP_URL || "https://api.workoutxapp.com/mcp").replace(/\/+$/, "");
 const API_KEY = process.env.WORKOUTX_API_KEY || "";
 
