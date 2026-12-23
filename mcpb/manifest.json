@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "workoutx",
   "display_name": "WorkoutX Exercise API",
-  "version": "2.1.0",
-  "description": "1,900+ exercises with 720p video, a workout and program generator, supplements, and developer tools for building fitness apps.",
-  "long_description": "Connects Claude to the hosted WorkoutX MCP server (https://api.workoutxapp.com/mcp): search exercises with video, find alternatives, estimate calories, generate workouts and multi-week programs, look up supplements, and use developer tools for typed models, code examples, request debugging and usage stats. Every tool call counts as one request on your WorkoutX plan. Free key (500 requests, no card): https://workoutxapp.com/dashboard.html",
+  "version": "2.1.1",
+  "description": "1,900+ exercises with 720p video, a workout and program generator, supplements, a Calorie API, and developer tools for building fitness apps.",
+  "long_description": "Connects Claude to the hosted WorkoutX MCP server (https://api.workoutxapp.com/mcp): search exercises with video, find alternatives, estimate calories, generate workouts and multi-week programs, look up supplements, search 3.4M packaged foods by name or barcode, and use developer tools for typed models, code examples, request debugging, usage stats and Body Scan API integration. Every tool call counts as one request on your WorkoutX plan. Free key (500 requests in total, no card): https://workoutxapp.com/dashboard.html",
   "author": {
     "name": "WorkoutX",
     "email": "support@workoutxapp.com",
@@ -52,6 +52,18 @@
     {
       "name": "get_code_example",
       "description": "Snippets for React Native, Swift, Flutter, Next.js, Node and Python."
+    },
+    {
+      "name": "get_body_scan_integration",
+      "description": "How to add the WorkoutX Body Scan API to an app, with ready code."
+    },
+    {
+      "name": "get_body_scan_sample_response",
+      "description": "Sample Body Scan API responses for building the UI without scan credits."
+    },
+    {
+      "name": "estimate_body_fat",
+      "description": "Body fat estimates from tape measurements. No photo."
     },
     {
       "name": "diagnose_request",
@@ -116,6 +128,14 @@
     {
       "name": "get_supplement_stack",
       "description": "Recommended supplement stack for a goal."
+    },
+    {
+      "name": "search_foods",
+      "description": "Packaged foods by name or brand with calories and macros."
+    },
+    {
+      "name": "get_food_by_barcode",
+      "description": "Calories and macros for a food by barcode."
     },
     {
       "name": "check_api_key",
